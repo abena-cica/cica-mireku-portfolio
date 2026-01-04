@@ -1,0 +1,107 @@
+<script setup lang="ts">
+  import { ExternalLink } from 'lucide-vue-next'
+  interface Project {
+    title: string
+    category: string
+    description: string
+    image: string
+    tech: string[]
+    link: string
+  }
+
+  const projects: Project[] = [
+    {
+      title: 'Pharmacy OTC Sales Analysis',
+      category: 'Data Analysis',
+      description:
+        'Analyzed OTC sales data to identify trends and patterns, resulting in a 20% increase in sales through targeted interventions.',
+      image: '/images/pharmacy_project.jpg',
+      tech: ['Python', 'Scikit-learn', 'Pandas', 'Matplotlib'],
+      link: 'https://github.com/abena-cica/pharmacy_over-the-counter_sales',
+    },
+    {
+      title: 'Marketing Campaign Performance',
+      category: 'Data Analysis',
+      description:
+        'Analyzed marketing campaign data to identify trends and patterns, resulting in a 20% increase in sales through targeted interventions.',
+      image: '/images/marketing_project.jpg',
+      tech: ['Power BI', 'SQL', 'DAX', 'Azure'],
+      link: 'https://github.com/abena-cica/marketing_campaign_performance_analysis',
+    },
+    {
+      title: 'Customer Behaviour Analysis',
+      category: 'Data Analysis',
+      description:
+        'Analyzed customer behaviour data to identify trends and patterns, resulting in a 20% increase in sales through targeted interventions.',
+      image: '/images/customer_analysis_project.jpg',
+      tech: ['Python', 'SQL', 'Airflow', 'BigQuery'],
+      link: 'https://github.com/abena-cica/customer_behaviour_analysis',
+    },
+  ]
+</script>
+
+<template>
+  <section id="projects" class="py-24 bg-white dark:bg-black">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-2xl text-center mb-16">
+        <h2
+          id="projects-heading"
+          class="text-3xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-4xl"
+        >
+          Selected Case Studies
+        </h2>
+        <p class="mt-4 text-lg text-gray-600 dark:text-gray-300">
+          High-impact projects demonstrating analytical and technical capabilities.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <article
+          v-for="project in projects"
+          :key="project.title"
+          class="group relative flex flex-col overflow-hidden rounded-2xl border border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-zinc-900 hover:shadow-lg transition-all duration-300"
+        >
+          <div class="aspect-video overflow-hidden bg-gray-200 dark:bg-gray-800">
+            <img
+              :src="project.image"
+              :alt="`${project.title} preview`"
+              loading="lazy"
+              class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+            />
+          </div>
+
+          <div class="flex flex-1 flex-col p-6">
+            <h3 class="mt-2 text-xl font-bold text-gray-900 dark:text-white">
+              <a :href="project.link">
+                <span class="absolute inset-0"></span>
+                {{ project.title }}
+              </a>
+            </h3>
+
+            <p class="text-sm text-pink-600 dark:text-pink-400 mt-1 mb-4">{{ project.category }}</p>
+
+            <p class="flex-auto text-base text-gray-600 dark:text-gray-300 mb-4">
+              {{ project.description }}
+            </p>
+
+            <div class="flex flex-wrap gap-2 mt-auto">
+              <span
+                v-for="tag in project.tech"
+                :key="tag"
+                class="inline-flex items-center rounded-sm bg-gray-100 dark:bg-zinc-800 px-2 py-0.5 text-xs font-medium text-gray-600 dark:text-gray-400"
+                >{{ tag }}</span
+              >
+            </div>
+
+            <div
+              class="mt-6 flex items-center gap-1 text-sm font-semibold text-pink-600 dark:text-pink-400 group-hover:text-pink-500"
+            >
+              View Details
+              <ExternalLink class="h-4 w-4" />
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</template>

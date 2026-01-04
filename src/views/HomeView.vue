@@ -1,9 +1,15 @@
 <script setup lang="ts">
-import TheWelcome from '../components/TheWelcome.vue'
+import HeroSection from '../components/HeroSection.vue'
+import ExperienceSection from '../components/ExperienceSection.vue'
+import EducationSection from '../components/EducationSection.vue'
+import ProjectsSection from '../components/ProjectsSection.vue'
 </script>
 
 <template>
-  <main>
-    <TheWelcome />
-  </main>
+  <div>
+    <HeroSection />
+    <ExperienceSection />
+    <EducationSection />
+    <ProjectsSection />
+  </div>
 </template>
