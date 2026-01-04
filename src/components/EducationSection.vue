@@ -27,7 +27,7 @@
       date: '2025',
     },
     {
-      name: 'Data Analysis with Python',
+      name: 'Data Analysis with Python & SQL',
       issuer: 'Div Technologies',
       date: '2025',
     },
@@ -94,4 +94,3 @@
     </div>
   </section>
 </template>
-
