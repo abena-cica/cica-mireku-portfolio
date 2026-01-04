@@ -60,7 +60,7 @@
       <h1
         class="text-5xl font-extrabold tracking-tight text-gray-900 dark:text-white sm:text-7xl mb-8"
       >
-        Cica Abena Mireku
+        Abena Cica Mireku
         <br />
         <span class="text-transparent bg-clip-text bg-gradient-to-r from-pink-600 to-rose-500"
           >Data Analyst</span
