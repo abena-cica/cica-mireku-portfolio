@@ -34,10 +34,9 @@
       </div>
       <div class="mt-8 md:order-1 md:mt-0">
         <p class="text-center text-xs leading-5 text-gray-500">
-          &copy; {{ currentYear }} Cica Abena Mireku • Data Analyst • Crafted with Precision
+          &copy; {{ currentYear }} Abena Cica Mireku • Data Analyst • Crafted with Precision
         </p>
       </div>
     </div>
   </footer>
 </template>
-

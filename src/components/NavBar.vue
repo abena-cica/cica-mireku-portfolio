@@ -19,7 +19,7 @@
         <!-- Logo -->
         <div class="shrink-0 flex items-center">
           <RouterLink to="/" class="text-xl font-bold text-gray-900 dark:text-white">
-            Cica Abena Mireku
+            Abena Cica Mireku
           </RouterLink>
         </div>
 
