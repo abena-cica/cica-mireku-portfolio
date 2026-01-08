@@ -1,31 +1,31 @@
 <script setup lang="ts">
-  import { Briefcase, Calendar } from 'lucide-vue-next'
-  const jobs = [
-    {
-      title: 'Data Analyst (Remote)',
-      company: 'Institute of Modern Technologies (IMT GHANA)',
-      period: 'Sep 2023 - Dec 2025',
-      description:
-        'Cleaned, analyzed, and visualized complex datasets using industry-standard tools such as Excel, SQL, Python, and Power BI. Focused on improving accuracy and automating insight generation for research reports.',
-    },
-    {
-      title: 'Data Analyst (Remote)',
-      company: 'Pharmacy Network',
-      period: 'Sep 2025 - Dec 2025',
-      description:
-        'Analyzed pharmacy sales and inventory datasets exceeding 100,000 records. Leveraged Python and SQL to uncover patterns that optimized stock management and significantly reduced medicine expiry rates by 15%.',
-    },
-  ]
+import { Briefcase, Calendar } from 'lucide-vue-next'
+const jobs = [
+  {
+    title: 'Data Analyst (Remote)',
+    company: 'Institute of Modern Technologies (IMT GHANA)',
+    period: 'Sep 2023 - Dec 2025',
+    description:
+      'Cleaned, analyzed, and visualized complex datasets using industry-standard tools such as Excel, SQL, Python, and Power BI. Focused on improving accuracy and automating insight generation for research reports.',
+  },
+  {
+    title: 'Data Analyst (Remote)',
+    company: 'Pharmacy Network',
+    period: 'Sep 2025 - Dec 2025',
+    description:
+      'Analyzed pharmacy sales and inventory datasets exceeding 100,000 records. Leveraged Python and SQL to uncover patterns that optimized stock management and significantly reduced medicine expiry rates by 15%.',
+  },
+]
 
-  const skills = [
-    'Python (Pandas, NumPy)',
-    'SQL (MySQL)',
-    'Power BI',
-    'Excel',
-    'Data Cleaning & ETL',
-    'Statistical Modeling',
-    'Matplotlib & Seaborn',
-  ]
+const skills = [
+  'Python (Pandas, NumPy)',
+  'SQL (MySQL)',
+  'Power BI',
+  'Excel',
+  'Data Cleaning & ETL',
+  'Statistical Modeling',
+  'Matplotlib & Seaborn',
+]
 </script>
 
 <template>
@@ -40,11 +40,16 @@
             Professional Profile
           </h2>
           <p class="text-lg text-gray-600 dark:text-gray-300 mb-8">
-            Motivated and detail-oriented professional with a strong interest in technology and
-            data-driven problem solving. Currently pursuing a Master’s degree in Management and
-            Administration, I bring a unique blend of administrative strength and technical
-            capability to support organizational goals effectively. I specialize in bridging the gap
-            between complex data and business strategy.
+            I am a motivated and detail‑oriented professional with a strong interest in technology
+            and data‑driven problem solving. Experienced in supporting senior executives, managing
+            confidential information, and ensuring smooth office operations. Having pursued a
+            Master’s degree in Management and Administration, I have gained advanced skills in
+            organizational strategy, leadership, and decision‑making. Actively developing practical
+            expertise in data analysis using Excel, SQL, Power BI, Python and AI Tools, I help
+            businesses and organizations understand and interpret actionable insights. I am
+            recognized for adaptability, strong analytical thinking, and a commitment to continuous
+            learning. I therefore bring a blend of administrative strength and technical capability
+            to support organizational goals and businesses effectively.
           </p>
 
           <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-4">
@@ -93,4 +98,3 @@
     </div>
   </section>
 </template>
-
