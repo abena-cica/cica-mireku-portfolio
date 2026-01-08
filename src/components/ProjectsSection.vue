@@ -1,43 +1,43 @@
 <script setup lang="ts">
-  import { ExternalLink } from 'lucide-vue-next'
-  interface Project {
-    title: string
-    category: string
-    description: string
-    image: string
-    tech: string[]
-    link: string
-  }
+import { ExternalLink } from 'lucide-vue-next'
+interface Project {
+  title: string
+  category: string
+  description: string
+  image: string
+  tech: string[]
+  link: string
+}
 
-  const projects: Project[] = [
-    {
-      title: 'Pharmacy OTC Sales Analysis',
-      category: 'Data Analysis',
-      description:
-        'Analyzed OTC sales data to identify trends and patterns, resulting in a 20% increase in sales through targeted interventions.',
-      image: '/images/pharmacy_project.jpg',
-      tech: ['Python', 'Scikit-learn', 'Pandas', 'Matplotlib'],
-      link: 'https://github.com/abena-cica/pharmacy_over-the-counter_sales',
-    },
-    {
-      title: 'Marketing Campaign Performance',
-      category: 'Data Analysis',
-      description:
-        'Analyzed marketing campaign data to identify trends and patterns, resulting in a 20% increase in sales through targeted interventions.',
-      image: '/images/marketing_project.jpg',
-      tech: ['Power BI', 'SQL', 'DAX', 'Azure'],
-      link: 'https://github.com/abena-cica/marketing_campaign_performance_analysis',
-    },
-    {
-      title: 'Customer Behaviour Analysis',
-      category: 'Data Analysis',
-      description:
-        'Analyzed customer behaviour data to identify trends and patterns, resulting in a 20% increase in sales through targeted interventions.',
-      image: '/images/customer_analysis_project.jpg',
-      tech: ['Python', 'SQL', 'Airflow', 'BigQuery'],
-      link: 'https://github.com/abena-cica/customer_behaviour_analysis',
-    },
-  ]
+const projects: Project[] = [
+  {
+    title: 'Pharmacy Dataset',
+    category: 'Data Analysis',
+    description:
+      'This project analyzes retail pharmacy over-the-counter (OTC) sales data and presents key business insights through an interactive Excel dashboard. The goal is to help pharmacy managers and business owners understand sales performance, identify revenue-driving products and categories, and make informed inventory and sales decisions.',
+    image: '/images/pharmacy_project.jpg',
+    tech: ['Python', 'Scikit-learn', 'Pandas', 'Matplotlib'],
+    link: 'https://github.com/abena-cica/pharmacy_over-the-counter_sales',
+  },
+  {
+    title: 'Marketing Campaign Performance Analysis Dataset',
+    category: 'Data Analysis',
+    description:
+      'This project analyzes marketing campaign performance using Excel to evaluate key metrics such as impressions, clicks, conversion rate, acquisition cost, and ROI. The goal is to understand campaign effectiveness across channels, locations, and campaign types.',
+    image: '/images/marketing_project.jpg',
+    tech: ['Power BI', 'SQL', 'DAX', 'Azure'],
+    link: 'https://github.com/abena-cica/marketing_campaign_performance_analysis',
+  },
+  {
+    title: 'Customer Behaviour Analysis',
+    category: 'Data Analysis',
+    description:
+      'Analyzed customer behaviour data to identify trends and patterns, resulting in a 20% increase in sales through targeted interventions.',
+    image: '/images/customer_analysis_project.jpg',
+    tech: ['Python', 'SQL', 'Airflow', 'BigQuery'],
+    link: 'https://github.com/abena-cica/customer_behaviour_analysis',
+  },
+]
 </script>
 
 <template>
