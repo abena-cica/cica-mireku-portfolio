@@ -37,6 +37,24 @@ const projects: Project[] = [
     tech: ['Python', 'SQL', 'Airflow', 'BigQuery'],
     link: 'https://github.com/abena-cica/customer_behaviour_analysis',
   },
+ {
+  title: 'Automated Invoice Generation System',
+  category: 'Automation / Data Analysis',
+  description:
+    'Developed an Excel-based automated invoice system with PDF export, WhatsApp sharing, and real-time sales tracking, improving efficiency and reducing manual processing time by over 60%.',
+  image: '/images/invoice-screenshot.png',
+  tech: ['Excel', 'VBA', 'Automation'],
+  link: 'https://github.com/abena-cica/Invoice-Automation-System',
+},
+{
+  title: 'Automated Receipt Generator System',
+  category: 'Automation / Data Analysis',
+  description:
+    'Built an automated receipt generation system in Excel with structured transaction tracking and PDF export, enhancing accuracy and reducing manual errors by approximately 50%.',
+  image: '/images/receipt-screenshot.png',
+  tech: ['Excel', 'Data Tracking', 'Automation'],
+  link: 'https://github.com/abena-cica/receipt-generator-system',
+},
 ]
 </script>
 
